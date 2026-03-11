@@ -1,0 +1,41 @@
+.simple-date-icon {
+    cursor: pointer;
+    opacity: 0.5;
+    margin-right: 4px;
+    vertical-align: middle;
+    display: inline-flex;
+    align-items: center;
+}
+
+.simple-date-icon:hover {
+    opacity: 1;
+}
+
+.simple-date-icon svg {
+    width: 14px;
+    height: 14px;
+}
+
+.simple-datepicker-container {
+    position: absolute;
+    z-index: 1000;
+    background: var(--background-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.simple-datepicker-input {
+    background: var(--background-primary);
+    color: var(--text-normal);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.simple-datepicker-input:focus {
+    border-color: var(--accent-color);
+}

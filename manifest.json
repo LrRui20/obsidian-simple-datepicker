@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-simple-datepicker",
+  "name": "Simple Date Picker",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "识别 YYYY-MM-DD 格式日期，点击日历图标弹出日期选择器",
+  "author": "LrRui20",
+  "apiVersion": "1"
+}
