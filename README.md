@@ -2,7 +2,11 @@
 
 A lightweight Obsidian plugin that recognizes dates in YYYY-MM-DD format and provides a calendar icon before the date. Clicking the icon opens a date picker for editing.
 
-This project is MIT licensed. See LICENSE.md for details.
+![Screenshot](screenshots/show.png)
+
+---
+
+**[English](README.md) | [中文](README_zh.md)**
 
 ---
 
@@ -21,10 +25,10 @@ This project is inspired by [datepicker-plugin](https://github.com/joycode-hub/d
 
 ## Installation & Activation
 
-1. Clone or download this repository
-2. In Obsidian: Settings → Community plugins → Enable "Developer mode"
-3. Click "Load unpacked plugin" and select the plugin directory
-4. Enable the plugin to use
+1. Download `main.js`, `styles.css`, and `manifest.json` from [GitHub Releases](https://github.com/LrRui20/obsidian-simple-datepicker/releases)
+2. Create a folder `obsidian-simple-datepicker` in your vault's `/.obsidian/plugins/` directory
+3. Place the downloaded three files into the folder
+4. Enable the plugin in Settings → Community plugins
 
 ## Development
 
@@ -35,10 +39,6 @@ npm install
 # Build
 npm run build
 ```
-
-## Screenshots
-
-![Screenshot](screenshots/show.png)
 
 ## License
 

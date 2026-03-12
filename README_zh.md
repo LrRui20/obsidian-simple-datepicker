@@ -2,7 +2,11 @@
 
 一个轻量级的 Obsidian 插件，识别 YYYY-MM-DD 格式的日期，并在日期前显示日历图标，点击图标可弹出日期选择器进行编辑。
 
-本项目采用 MIT 协议开源，详见 LICENSE.md。
+![Screenshot](screenshots/show.png)
+
+---
+
+**[English](README.md) | [中文](README_zh.md)**
 
 ---
 
@@ -21,10 +25,10 @@
 
 ## 安装与启用
 
-1. 克隆或下载本仓库
-2. 在 Obsidian 中：设置 → 社区插件 → 启用「开发者模式」
-3. 点击「加载未打包插件」，选择本插件所在目录
-4. 启用插件即可使用
+1. 从 [GitHub Releases](https://github.com/LrRui20/obsidian-simple-datepicker/releases) 下载`main.js`, `styles.css`, 和 `manifest.json`文件
+2. 在你的仓库`/.obsidian/plugins`目录下创建`obsidian-simple-datepicker`文件夹
+3. 将下载的三个文件放入`obsidian-simple-datepicker`文件夹中
+4. 在设置 → 社区插件中启用插件
 
 ## 自行开发
 
@@ -35,10 +39,6 @@ npm install
 # 构建
 npm run build
 ```
-
-## 截图
-
-![Screenshot](screenshots/show.png)
 
 ## 许可
 
